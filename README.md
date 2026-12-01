@@ -42,3 +42,9 @@ The website folder is about 60 MB because of the video clips. If your host limit
 - The chat button (bottom right) is a **website assistant**: it answers from the information on your site (dramas, episodes, shorts, songs, reviews, sign in) and never invents cast, dates or numbers. It works without any key.
 - **Real AI mode (optional, paid):** get an Anthropic API key, add it in Netlify > Environment variables as `ANTHROPIC_API_KEY` (optional `ANTHROPIC_MODEL`), set `aiChat: true` in `config.js`, redeploy. If the AI is unavailable the assistant falls back to the built-in answers. The function (`netlify/functions/chat.js`) limits each visitor to 20 questions per hour per server instance and only answers from the facts written inside it. Update those facts when you add a drama.
 - Poster gallery images come from `/images/`. Effects live in `fx.js` (3D tilt, parallax, coverflow gallery).
+
+## Vercel deploy (this version)
+- Import the folder/zip into Vercel (Framework: Other, no build command, output directory: `.`).
+- `vercel.json` replaces netlify.toml/_redirects/_headers. `/.netlify/functions/*` URLs are rewritten to `/api/*` so the site code works unchanged.
+- Environment variables (Vercel > Settings > Environment Variables): `YOUTUBE_API_KEY`, `ANTHROPIC_API_KEY` (optional).
+- Videos are ~60 MB; Vercel Hobby has a 100 GB/month bandwidth limit.

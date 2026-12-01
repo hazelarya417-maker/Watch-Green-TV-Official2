@@ -26,7 +26,7 @@
   /* poster gallery */
   var S=$('cfs'),CF=$('cf'); if(!S||!CF)return;
   var ITEMS=[
-    {t:'HAQ',img:'/images/haq.jpg',href:'/dramas/haq/',cap:'Romantic Drama'},
+    {t:'HAQ',img:'/images/haq.jpg',href:'/dramas/haq/',cap:'Islamic Drama'},
     {t:'DUA',img:'/images/dua.jpg',href:'/dramas/dua/',cap:'Kuch Faislay Aasman Par Hotay Hain'},
     {t:'Haveli Number 13',img:'/images/haveli-number-13.jpg',href:'/dramas/haveli-number-13/',cap:'Horror Drama'},
     {t:'Muhabbat Ki Dastak',img:'/images/muhabbat-ki-dastak.jpg',href:'/dramas/muhabbat-ki-dastak/',cap:'Romantic Drama'},
